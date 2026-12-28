@@ -60,12 +60,12 @@
         REV {
             display-name = "Revit";
             bindings = <
-&kp LC(LA(F7))  &kp LC(LA(F8))  &to 3
-&kp LC(LA(F4))  &kp LC(LA(F5))  &kp LC(LA(F6))
-&kp LC(LA(F9))  &kp LC(LA(F2))  &kp LC(LA(F3))
+&kp LC(LA(NUMBER_7))  &kp LC(LA(NUMBER_8))  &to 3
+&kp LC(LA(NUMBER_4))  &kp LC(LA(NUMBER_5))  &kp LC(LA(NUMBER_6))
+&kp LC(LA(NUMBER_1))  &kp LC(LA(NUMBER_2))  &kp LC(LA(NUMBER_3))
             >;
 
-            sensor-bindings = <&inc_dec_kp (F10) LC(LA(F10))>;
+            sensor-bindings = <&inc_dec_kp (LC(LA(NUMBER_9))) LC(LA(NUMBER_0))>;
         };
 
         BLE {
