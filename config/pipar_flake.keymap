@@ -22,7 +22,7 @@
         compatible = "zmk,combos";
 
         bluetooth {
-            bindings = <&to 2>;
+            bindings = <&to 0>;
             key-positions = <7 6 8>;
         };
     };
@@ -30,25 +30,9 @@
     keymap {
         compatible = "zmk,keymap";
 
-        layer_1 {
-            // --------------------------- //
-            // | BT_CLR | none | ENCODER | //
-            // | BT_0   | BT_1 | BT_2    | //
-            // | BT_3   | BT_4 | trans   | //
-
-            display-name = "Rhino";
+        BEW {
             bindings = <
-&kp F7  &kp F8  &to 1
-&kp F4  &kp F5  &kp F6
-&kp F1  &kp F2  &kp F3
-            >;
-
-            sensor-bindings = <&inc_dec_kp F10 F9>;
-        };
-
-        layer_2 {
-            bindings = <
-&kp SPACE       &kp PRINTSCREEN  &to 0
+&kp SPACE       &kp PRINTSCREEN  &to 1
 &kp HOME        &kp UP_ARROW     &kp END
 &kp LEFT_ARROW  &kp DOWN_ARROW   &kp RIGHT_ARROW
             >;
@@ -57,7 +41,34 @@
             sensor-bindings = <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
         };
 
-        blutooth {
+        RHI {
+            // --------------------------- //
+            // | BT_CLR | none | ENCODER | //
+            // | BT_0   | BT_1 | BT_2    | //
+            // | BT_3   | BT_4 | trans   | //
+
+            display-name = "Rhino";
+            bindings = <
+&kp F7  &kp F8  &to 2
+&kp F4  &kp F5  &kp F6
+&kp F1  &kp F2  &kp F3
+            >;
+
+            sensor-bindings = <&inc_dec_kp F10 F9>;
+        };
+
+        REV {
+            display-name = "Revit";
+            bindings = <
+&kp LC(LA(F7))  &kp LC(LA(F8))  &to 3
+&kp LC(LA(F4))  &kp LC(LA(F5))  &kp LC(LA(F6))
+&kp LC(LA(F9))  &kp LC(LA(F2))  &kp LC(LA(F3))
+            >;
+
+            sensor-bindings = <&inc_dec_kp (F10) LC(LA(F10))>;
+        };
+
+        BLE {
             display-name = "Bluetooth";
             bindings = <
 &bt BT_CLR    &bt BT_CLR_ALL  &to 0
